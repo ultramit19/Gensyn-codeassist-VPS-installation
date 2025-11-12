@@ -45,7 +45,9 @@ Also to test Gensyn's newly designed system and contribute to its development :b
 
  ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/5438af096b90474f131ba238c2ab2c5e939b3761/2025-11-12%2015_10_08-Window.png)
  
-* If you're still having trouble, this video might also help:
+ `This is your Ssh-key` You need to add this to the ssh-key section in the settings tab on the site where you purchased the server.
+ 
+* If you still have problems creating ssh-key, this video will help:
   https://www.youtube.com/watch?v=hPMNkekr8oU
   
 ---
@@ -53,6 +55,8 @@ Also to test Gensyn's newly designed system and contribute to its development :b
  # 2)   Adding SSH Key to VPS
  
  * I'm using Netcup as an example, but the settings are almost the same for most providers.
+ 
+`As I mentioned above, many VPS providers have an add ssh-key or add key tab in the settings tab.`
 
 <img src="https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/0df0f377dee3dc122895d03e6251939ca4bc60aa/scp_media_install_ssh-key.png?raw=true" alt="Netcup add shhkey" width="400">
 
