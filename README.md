@@ -73,21 +73,35 @@ Also to test Gensyn's newly designed system and contribute to its development :b
 
   `Paste these codes one by one`
   
- ```bashgit clone https://github.com/gensyn-ai/codeassist.git```
+ ```bash
+ git clone https://github.com/gensyn-ai/codeassist.git
+ ```
 
- ```bashcd codeassist```
+ ```bash
+ cd codeassist
+ ```
  
- ```bashsudo apt-get update && sudo apt-get install -y ca-certificates curl && sudo install -m 0755 -d /etc/apt/keyrings && sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc && sudo chmod a+r /etc/apt/keyrings/docker.asc && echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo ${UBUNTU_CODENAME:-$VERSION_CODENAME}) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null && sudo apt-get update && sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin && sudo systemctl enable --now docker```
+ ```bash
+sudo apt-get update && sudo apt-get install -y ca-certificates curl && sudo install -m 0755 -d /etc/apt/keyrings && sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc && sudo chmod a+r /etc/apt/keyrings/docker.asc && echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo ${UBUNTU_CODENAME:-$VERSION_CODENAME}) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null && sudo apt-get update && sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin && sudo systemctl enable --now docker
+ ```
  
- ```bashcurl -LsSf https://astral.sh/uv/install.sh | sh```
+ ```bash
+ curl -LsSf https://astral.sh/uv/install.sh | sh
+ ```
  
- ```bashsource ~/.bashrc```
+ ```bash
+ source ~/.bashrc
+ ```
  
- ```bashwhich docker```
+ ```bash
+ which docker
+ ```
  
-`bashif you see usr/bin/docker` then
+* if you see `usr/bin/docker` then
 
- ```bashuv run run.py```
+ ```bas
+ huv run run.py
+ ```
  
  `it will ask you your hf token adress  (which you created on the hugging face site) copy it only once '' it will be invisible after copying ''`
 * press `enter`
