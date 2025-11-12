@@ -18,7 +18,8 @@ Also to test Gensyn's newly designed system and contribute to its development :b
 # Requirements for installation:
 * **Rent your server from VPS providers like Netcup, Contabo, Serverica (according to your budget)**
 
-![SSH Key Ekranı](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/6e8bc4810fdd87f9c685ba80e833f5f850a86a24/photo_2025-11-12_14-46-24.jpg?raw=true)
+<img src="https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/6e8bc4810fdd87f9c685ba80e833f5f850a86a24/photo_2025-11-12_14-46-24.jpg?raw=true" alt="SSH Key Ekranı" width="400">
+
 
 
  ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/6e8bc4810fdd87f9c685ba80e833f5f850a86a24/photo_2025-11-12_14-46-24.jpg)
