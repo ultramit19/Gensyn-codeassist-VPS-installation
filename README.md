@@ -1,3 +1,5 @@
+ ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/e6dab8a75648f557766127b0e9cfa060ad2afbf8/2025-11-12%2020_13_23-Window.png)
+
 # Gensyn-codeassist-VPS-installation
 Codeassist Installation on VPS is explained step by step.
 # System requirements:
@@ -132,3 +134,17 @@ sudo apt-get update && sudo apt-get install -y ca-certificates curl && sudo inst
 
 <img src="https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/c1fe3ec3f6625d0a8effa26951813e1d3b272a37/2025-11-12%2020_04_00-Window.png?raw=true" alt="SSH Key Ekranı" width="400">
 
+---
+
+:mega: :mega: :mega: :mega:
+# 5) WHEN YOU WANT TO CONNECT AGAIN TO YOUR VPS: :mega:
+OPEN YOUR TERMINAL 
+
+* ssh -L 8000:localhost:8000 -L 8008:localhost:8008 -L 3000:localhost:3000 -L 8001:localhost:8001 root@`vps ip address`
+```bash
+cd codeassist
+```
+```bash
+uv run run.py
+```
+`http://localhost:3000/` Paste this into your  web browser
