@@ -30,7 +30,7 @@ Also to test Gensyn's newly designed system and contribute to its development :b
 * `4103nc174776235424 --- 4103nc174776235423 --- 4103nc174776235422 --- 4103nc174776235421 --- 4103nc174776235420 --- 4103nc174776235419 --- 4103nc174776235418 --- 4103nc174776235417 --- 4103nc174776235416 --- 4103nc174776235415 --- 4103nc174776235414 --- 4103nc174776235413 --- 4103nc174776235412 --- 4103nc174776235411 --- 4103nc174776235410 --- 4103nc17477623549 --- 4103nc17477623548 --- 4103nc17477623547 --- 4103nc17477623546 --- 4103nc17477623545 --- 4103nc17477623544 --- 4103nc17477623543 --- 4103nc17477623542 --- 4103nc17477623541 --- 4103nc17477623540`
 ---
 # 1) Installing SSH-KEY on your computer
-* `To connect to Code Assist, we need public sshkey. First, open cmd (Command Prompt) on Windows. For Mac, open Terminal.`
+* To connect to Code Assist, we need public sshkey. First, open `cmd` (Command Prompt) on Windows. For Mac, open `Terminal`
 * Enter the following command:
 ```sh-keygen```
 - Just press Enter to proceed to all three questions.
