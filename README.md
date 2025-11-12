@@ -99,8 +99,8 @@ sudo apt-get update && sudo apt-get install -y ca-certificates curl && sudo inst
  
 * if you see `usr/bin/docker` then
 
- ```bas
- huv run run.py
+ ```bash
+ uv run run.py
  ```
  
  `it will ask you your hf token adress  (which you created on the hugging face site) copy it only once '' it will be invisible after copying ''`
@@ -109,6 +109,22 @@ sudo apt-get update && sudo apt-get install -y ca-certificates curl && sudo inst
 
   ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/d32a0fed08f7a54014532e1cd2a766c6aaf437f5/2025-11-09_22_22_18-Window.png)
 
+---
 
+# 4) Now connect to code Assist page
+* type `http://localhost:3000/`  this into your browser (chorme,opera etc...) `Dont use vpn`
+* You'll see page like this :
 
- 
+<img src="https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/d9d153ee93dd5ba68bda2289452dff19a513a798/2025-11-12%2019_58_29-Window.png?raw=true" alt="SSH Key Ekranı" width="400">
+
+* Find the solution Solve the problems and submit.
+  
+<img src="https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/d7765ffe41e8d3bcd2147d04dd0bfbcc1d838549/2025-11-09_23_04_09-Window.png?raw=true" alt="SSH Key Ekranı" width="400">
+
+*  You can solve as many problems as you want; there's no limit. When you want to exit, return to the terminal to save the model and stop it with `Ctrl+C`. Wait a bit (sometimes it can take 5 minutes or more). You may see a connection waiting error. Ignore it and wait.
+
+* Check your Participation at https://dashboard.gensyn.ai
+* Give some time and finally you'll got your first Points! :sunglasses:  Good luck :computer:
+
+<img src="https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/c1fe3ec3f6625d0a8effa26951813e1d3b272a37/2025-11-12%2020_04_00-Window.png?raw=true" alt="SSH Key Ekranı" width="400">
+
