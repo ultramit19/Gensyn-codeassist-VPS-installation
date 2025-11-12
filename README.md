@@ -25,7 +25,7 @@ Also to test Gensyn's newly designed system and contribute to its development :b
 * **I myself use the VPS 4000 for codeassist. But you can also try other models (depending on your budget).
 
  ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/ae7293496050a379db0fc53f38a1209f65254d44/2025-11-12%2014_35_35-Window.png)
-* COUPONS: (Note::rotating_light: the coupons I left are only valid for the VPS 4000 discount)
+* COUPONS: (Note: the coupons I left are only valid for the VPS 4000 discount) :rotating_light:
 * `4103nc174776235424 --- 4103nc174776235423 --- 4103nc174776235422 --- 4103nc174776235421 --- 4103nc174776235420 --- 4103nc174776235419 --- 4103nc174776235418 --- 4103nc174776235417 --- 4103nc174776235416 --- 4103nc174776235415 --- 4103nc174776235414 --- 4103nc174776235413 --- 4103nc174776235412 --- 4103nc174776235411 --- 4103nc174776235410 --- 4103nc17477623549 --- 4103nc17477623548 --- 4103nc17477623547 --- 4103nc17477623546 --- 4103nc17477623545 --- 4103nc17477623544 --- 4103nc17477623543 --- 4103nc17477623542 --- 4103nc17477623541 --- 4103nc17477623540`
 ---
 # Installing SSH-KEY on your computer
