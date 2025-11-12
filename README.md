@@ -14,8 +14,21 @@ Codeassist Installation on VPS is explained step by step.
 ---
 
 ## Why Are We Setting Up This ?
-We do this for convenience for those who do not have a computer that is suitable for running Code Assist but want to rent a server and run Code Assist.
-Also to test Gensyn's newly designed system and contribute to its development :brain: :robot: :computer:
+Description
+
+By joining this test, you’ll help improve CodeAssist, a privacy-first AI coding assistant that runs locally and adapts to your personal coding style.
+
+:sparkles: Your benefits:
+
+Early access to next-gen decentralized coding AI
+
+Personalized code suggestions and faster workflows
+
+Keep your code private — nothing sent to the cloud
+
+🚀 Your contribution:
+
+Provide real-world feedback to improve accuracy, stability, and UX :brain: :robot: :computer:
 
 # Requirements for installation:
 * **Rent your server from VPS providers like Netcup, Contabo, Serverica (according to your budget)**
