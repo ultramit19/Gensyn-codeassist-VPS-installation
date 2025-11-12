@@ -73,25 +73,27 @@ Also to test Gensyn's newly designed system and contribute to its development :b
 
   `Paste these codes one by one`
   
- ```git clone https://github.com/gensyn-ai/codeassist.git```
+ ```bashgit clone https://github.com/gensyn-ai/codeassist.git```
 
- ```cd codeassist```
+ ```bashcd codeassist```
  
- ```sudo apt-get update && sudo apt-get install -y ca-certificates curl && sudo install -m 0755 -d /etc/apt/keyrings && sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc && sudo chmod a+r /etc/apt/keyrings/docker.asc && echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo ${UBUNTU_CODENAME:-$VERSION_CODENAME}) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null && sudo apt-get update && sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin && sudo systemctl enable --now docker```
+ ```bashsudo apt-get update && sudo apt-get install -y ca-certificates curl && sudo install -m 0755 -d /etc/apt/keyrings && sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc && sudo chmod a+r /etc/apt/keyrings/docker.asc && echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo ${UBUNTU_CODENAME:-$VERSION_CODENAME}) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null && sudo apt-get update && sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin && sudo systemctl enable --now docker```
  
- ```curl -LsSf https://astral.sh/uv/install.sh | sh```
+ ```bashcurl -LsSf https://astral.sh/uv/install.sh | sh```
  
- ```source ~/.bashrc```
+ ```bashsource ~/.bashrc```
  
- ```which docker```
+ ```bashwhich docker```
  
-`if you see usr/bin/docker` then
+`bashif you see usr/bin/docker` then
 
- ```uv run run.py```
+ ```bashuv run run.py```
  
  `it will ask you your hf token adress  (which you created on the hugging face site) copy it only once '' it will be invisible after copying ''`
 * press `enter`
-* 
+* You'll see terminal like this:
+
+  ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/d32a0fed08f7a54014532e1cd2a766c6aaf437f5/2025-11-09_22_22_18-Window.png)
 
 
 
