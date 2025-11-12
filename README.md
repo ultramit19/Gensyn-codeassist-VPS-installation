@@ -35,6 +35,6 @@ VSP 4000 RESMİ BURAYA <---------------------------
 3- Copy the path it gives and enter it into the terminal by adding `cat` at the beginning as follows.
 Terminaldeki ince uzun resim BURAYA <---------------------
 * If you're still having trouble, this video might also help:
-  Youtube rehber link buraya <----------------------------------
+  https://www.youtube.com/watch?v=hPMNkekr8oU
 ---
    
