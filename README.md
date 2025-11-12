@@ -1,2 +1,40 @@
 # Gensyn-codeassist-VPS-installation
-Installation on VPS is explained step by step.
+Codeassist Installation on VPS is explained step by step.
+# System requirements:
+:bulb:
+
+|  Component      | Minimum System Requirements       |
+| --------------- | --------------------------------- |
+| **CPU**         | Min. 8 or more vCPU               |
+| **RAM**         | Min. 8 recommended 16 or more GB  |
+| **Disk**        | Recommended 60 to 70 GB SSD       |
+
+---
+
+## Why Are We Setting Up This ?
+We do this for convenience for those who do not have a computer that is suitable for running Code Assist but want to rent a server and run Code Assist.
+Also to test Gensyn's newly designed system and contribute to its development :brain: :robot: :computer:
+
+# Requirements for installation:
+* **Rent your server from VPS providers like Netcup, Contabo, Serverica (according to your budget)**
+  VPS SİTELERİ RESMİ BURAYA <-----------------------
+* **In this guide, I'm using Netcup, a high-quality and fast VPS provider. You can choose whichever you prefer. I'm also providing a Netcup discount coupon for those interested.
+NETCUP DİĞER VPS MODELLERİ GENEL RESMİ BURAYA <--------------------
+* **I myself use the VPS 4000 for codeassist. But you can also try other models (depending on your budget).
+VSP 4000 RESMİ BURAYA <---------------------------
+* COUPONS: (Note::rotating_light: the coupons I left are only valid for the VPS 4000 discount)
+* `4103nc174776235424 --- 4103nc174776235423 --- 4103nc174776235422 --- 4103nc174776235421 --- 4103nc174776235420 --- 4103nc174776235419 --- 4103nc174776235418 --- 4103nc174776235417 --- 4103nc174776235416 --- 4103nc174776235415 --- 4103nc174776235414 --- 4103nc174776235413 --- 4103nc174776235412 --- 4103nc174776235411 --- 4103nc174776235410 --- 4103nc17477623549 --- 4103nc17477623548 --- 4103nc17477623547 --- 4103nc17477623546 --- 4103nc17477623545 --- 4103nc17477623544 --- 4103nc17477623543 --- 4103nc17477623542 --- 4103nc17477623541 --- 4103nc17477623540`
+---
+# Installing SSH-KEY on your computer
+* `To connect to Code Assist, we need public sshkey. First, open cmd (Command Prompt) on Windows. For Mac, open Terminal.`
+* Enter the following command:
+```sh-keygen```
+1-Just press Enter to proceed to all three questions.
+2- It will create your SSH key file and provide the key path on your computer. Copy it.
+  CMD TERMİNAL RESMİ BURAYA <-----------------------
+3- Copy the path it gives and enter it into the terminal by adding `cat` at the beginning as follows.
+Terminaldeki ince uzun resim BURAYA <---------------------
+* If you're still having trouble, this video might also help:
+  Youtube rehber link buraya <----------------------------------
+---
+   
