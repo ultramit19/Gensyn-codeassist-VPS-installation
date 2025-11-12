@@ -16,13 +16,13 @@ We do this for convenience for those who do not have a computer that is suitable
 Also to test Gensyn's newly designed system and contribute to its development :brain: :robot: :computer:
 
 # Requirements for installation:
-* **Rent your server from VPS providers like Netcup, Contabo, Serverica (according to your budget)**
+* ** Rent your server from VPS providers like Netcup, Contabo, Serverica (according to your budget)**
  ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/6e8bc4810fdd87f9c685ba80e833f5f850a86a24/photo_2025-11-12_14-46-24.jpg)
-* **In this guide, I'm using Netcup, a high-quality and fast VPS provider. You can choose whichever you prefer. I'm also providing a Netcup discount coupon for those interested.
+* ** In this guide, I'm using Netcup, a high-quality and fast VPS provider. You can choose whichever you prefer. I'm also providing a Netcup discount coupon for those interested.
 
  ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/ae7293496050a379db0fc53f38a1209f65254d44/2025-11-12%2014_34_48-Window.png)
  
-* **I myself use the VPS 4000 for codeassist. But you can also try other models (depending on your budget).
+* ** I myself use the VPS 4000 for codeassist. But you can also try other models (depending on your budget).
 
  ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/ae7293496050a379db0fc53f38a1209f65254d44/2025-11-12%2014_35_35-Window.png)
 * COUPONS: (Note: the coupons I left are only valid for the VPS 4000 discount) :rotating_light:
@@ -32,7 +32,7 @@ Also to test Gensyn's newly designed system and contribute to its development :b
 * `To connect to Code Assist, we need public sshkey. First, open cmd (Command Prompt) on Windows. For Mac, open Terminal.`
 * Enter the following command:
 ```sh-keygen```
-1-Just press Enter to proceed to all three questions.
+1- Just press Enter to proceed to all three questions.
 2- It will create your SSH key file and provide the key path on your computer. Copy it.
 
 ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/5438af096b90474f131ba238c2ab2c5e939b3761/photo_2025-11-12_15-08-27.jpg)
