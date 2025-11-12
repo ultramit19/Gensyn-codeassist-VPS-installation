@@ -39,10 +39,24 @@ Also to test Gensyn's newly designed system and contribute to its development :b
 ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/5438af096b90474f131ba238c2ab2c5e939b3761/photo_2025-11-12_15-08-27.jpg)
 
 - Copy the path it gives and enter it into the terminal by adding `cat` at the beginning as follows.
+```cat ~/.ssh/id_rsa.pub```
 
  ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/5438af096b90474f131ba238c2ab2c5e939b3761/2025-11-12%2015_10_08-Window.png)
  
 * If you're still having trouble, this video might also help:
   https://www.youtube.com/watch?v=hPMNkekr8oU
 ---
- # 2)   
+ # 2)   Adding SSH Key to VPS
+ 
+ * I'm using Netcup as an example, but the settings are almost the same for most providers. If you're connecting via Putty, I'll leave a screenshot.
+
+| NETCUP  |
+|:--------:|
+| ![Contabo](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/0df0f377dee3dc122895d03e6251939ca4bc60aa/scp_media_install_ssh-key.png) | ![Netcup](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/0df0f377dee3dc122895d03e6251939ca4bc60aa/PuTTY-settings.webp) |
+
+ 
+
+
+ 
+
+ 
