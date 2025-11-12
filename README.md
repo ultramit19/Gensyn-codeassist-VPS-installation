@@ -55,7 +55,9 @@ Also to test Gensyn's newly designed system and contribute to its development :b
  * I'm using Netcup as an example, but the settings are almost the same for most providers.
 
 <img src="https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/0df0f377dee3dc122895d03e6251939ca4bc60aa/scp_media_install_ssh-key.png?raw=true" alt="Netcup add shhkey" width="400">
+
 ---
+
 # 3) Create New HF TOKEN FOR Codeassist
 * After adding ssh-key to your server, it is necessary to create a new access token for hugging face. Create for codeassist. Save it and You'll use this.
 
@@ -68,16 +70,26 @@ Also to test Gensyn's newly designed system and contribute to its development :b
  * After you connect then, Install the codes below step by step:
  * CONNECT YOUR VPS: ssh -L 8000:localhost:8000 -L 8008:localhost:8008 -L 3000:localhost:3000 -L 8001:localhost:8001 root@`vps ip address`
  paste this into your vps terminal
+
   `Paste these codes one by one`
-* ```git clone https://github.com/gensyn-ai/codeassist.git```
-* ```cd codeassist```
-* ```sudo apt-get update && sudo apt-get install -y ca-certificates curl && sudo install -m 0755 -d /etc/apt/keyrings && sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc && sudo chmod a+r /etc/apt/keyrings/docker.asc && echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo ${UBUNTU_CODENAME:-$VERSION_CODENAME}) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null && sudo apt-get update && sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin && sudo systemctl enable --now docker```
-* ```curl -LsSf https://astral.sh/uv/install.sh | sh```
-* ```source ~/.bashrc```
-* ```which docker```
+  
+ ```git clone https://github.com/gensyn-ai/codeassist.git```
+
+ ```cd codeassist```
+ 
+ ```sudo apt-get update && sudo apt-get install -y ca-certificates curl && sudo install -m 0755 -d /etc/apt/keyrings && sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc && sudo chmod a+r /etc/apt/keyrings/docker.asc && echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo ${UBUNTU_CODENAME:-$VERSION_CODENAME}) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null && sudo apt-get update && sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin && sudo systemctl enable --now docker```
+ 
+ ```curl -LsSf https://astral.sh/uv/install.sh | sh```
+ 
+ ```source ~/.bashrc```
+ 
+ ```which docker```
+ 
 `if you see usr/bin/docker` then
-* ```uv run run.py```
-* `it will ask you your hf token adress  (which you created on the hugging face site) copy it only once '' it will be invisible after copying ''`
+
+ ```uv run run.py```
+ 
+ `it will ask you your hf token adress  (which you created on the hugging face site) copy it only once '' it will be invisible after copying ''`
 * press `enter`
 * 
 
