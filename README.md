@@ -20,9 +20,6 @@ Also to test Gensyn's newly designed system and contribute to its development :b
 
 <img src="https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/6e8bc4810fdd87f9c685ba80e833f5f850a86a24/photo_2025-11-12_14-46-24.jpg?raw=true" alt="SSH Key Ekranı" width="400">
 
-
-
- ![Image Alt](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/6e8bc4810fdd87f9c685ba80e833f5f850a86a24/photo_2025-11-12_14-46-24.jpg)
  
 * **In this guide, I'm using Netcup, a high-quality and fast VPS provider. You can choose whichever you prefer. I'm also providing a Netcup discount coupon for those interested**
 
@@ -53,14 +50,12 @@ Also to test Gensyn's newly designed system and contribute to its development :b
 ---
  # 2)   Adding SSH Key to VPS
  
- * I'm using Netcup as an example, but the settings are almost the same for most providers. If you're connecting via Putty, I'll leave a screenshot.
+ * I'm using Netcup as an example, but the settings are almost the same for most providers.
 
-| NETCUP  |
-|:--------:|
-| ![Contabo](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/0df0f377dee3dc122895d03e6251939ca4bc60aa/scp_media_install_ssh-key.png) | ![Netcup](https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/0df0f377dee3dc122895d03e6251939ca4bc60aa/PuTTY-settings.webp) |
+<img src="https://github.com/ultramit19/Gensyn-codeassist-VPS-installation/blob/0df0f377dee3dc122895d03e6251939ca4bc60aa/scp_media_install_ssh-key.png?raw=true" alt="Netcup add shhkey" width="400">
 
- 
 
+* After adding ssh-key to your server, it is necessary to create a new access token for hugging face.
 
  
 
