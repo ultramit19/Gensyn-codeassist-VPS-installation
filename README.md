@@ -13,22 +13,26 @@ Codeassist Installation on VPS is explained step by step.
 
 ---
 
-## Why Are We Setting Up This ?
-Description
+## Why Are We joining Codeassist ?
 
-By joining this test, you’ll help improve CodeAssist, a privacy-first AI coding assistant that runs locally and adapts to your personal coding style.
+* By joining this test, you’ll help improve CodeAssist, a privacy-first AI coding assistant that runs locally and adapts to your personal coding style.
 
 :sparkles: Your benefits:
 
-Early access to next-gen decentralized coding AI
+* Early access to next-gen decentralized coding AI
 
-Personalized code suggestions and faster workflows
+* Personalized code suggestions and faster workflows
 
-Keep your code private — nothing sent to the cloud
+* Keep your code private — nothing sent to the cloud
 
 🚀 Your contribution:
 
-Provide real-world feedback to improve accuracy, stability, and UX :brain: :robot: :computer:
+* Provide real-world feedback to improve accuracy, stability, and UX :brain: :robot: :computer:
+
+---
+
+# BEFORE WE START
+
 
 # Requirements for installation:
 * **Rent your server from VPS providers like Netcup, Contabo, Serverica (according to your budget)**
